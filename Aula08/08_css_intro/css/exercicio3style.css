@@ -1,0 +1,58 @@
+:root {
+  /* Azul escuro: HEX #1A3A6B | RGB(26,58,107) | HSL(215,61%,26%) */
+  --azul: #1A3A6B;
+  /* Laranja: HEX #F7941D | RGB(247,148,29) | HSL(33,93%,54%) */
+  --laranja: #F7941D;
+  --cinza-claro: #F5F5F5; --branco: #FFFFFF; --texto: #333333;
+}
+ 
+.swatch {
+  width: 150px; height: 150px; border-radius: 8px;
+  display: inline-flex; flex-direction: column;
+  justify-content: flex-end; padding: 10px;
+  color: white; font-size: 1.2rem;
+  transition: transform 0.2s;
+}
+.swatch:hover { transform: scale(1.05);
+               box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+ 
+/* Gradientes */
+.grad-1 { background: linear-gradient(to right, var(--azul), var(--laranja)); }
+.grad-2 { background: linear-gradient(135deg, #667eea, #764ba2); }
+.grad-3 { background: radial-gradient(circle, #fff, var(--azul)); }
+.grad-4 { background: conic-gradient(var(--azul), var(--laranja), var(--azul)); }
+
+/* 
+extra - para deixar o site mais apresentavel na aula */
+
+body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #fafafa;
+        }
+        h2 {
+            margin-top: 40px;
+            color: #333;
+        }
+        .container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        /* Ajuste para os blocos maiores de gradiente solicitados no passo 5 */
+        .grad-box {
+            width: 300px;
+            height: 150px;
+            border-radius: 8px;
+            display: flex;
+            align-items: flex-end;
+            padding: 10px;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+        }
+        /* Garantindo leitura do texto nos swatches de cores claras */
+        .texto-escuro {
+            color: #950000 !important;
+        }

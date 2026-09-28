@@ -1,0 +1,45 @@
+/* Descendente (espaço): qualquer <a> dentro de <nav> */
+nav a { text-decoration: none; }
+ 
+/* Filho direto (>): só <li> filhos diretos de <ul> */
+ul > li { list-style: square; }
+ 
+/* Adjacente (+): <p> logo depois de <h2> */
+h2 + p { font-size: 18px; }
+ 
+/* Irmão geral (~): todos os <p> depois de <h2> */
+h2 ~ p { color: #600; }
+
+/* Estado */
+a:hover { color: #F7941D; }    /* mouse por cima */
+a:focus { outline: 2px solid blue; } /* foco (Tab) */
+a:active { color: red; }           /* clicando */
+input:focus { border-color: #3498DB; }
+ 
+/* Posição */
+li:first-child { font-weight: bold; } /* 1º filho */
+li:last-child { border: none; }       /* último */
+tr:nth-child(even) { background: #757575; } /* pares */
+tr:nth-child(odd) { background: white; }   /* ímpares */
+ 
+/* Negação */
+p:not(.intro) { font-size: 14px; }  /* todos exceto .intro */
+
+/* Adicionar conteúdo antes/depois */
+a[href^="https"]::before {
+  content: "🔗 ";
+}
+ 
+.preco::after {
+  content: " /mês";
+  color: #999;
+  font-size: 14px;
+}
+ 
+/* Primeira letra e primeira linha */
+p::first-letter { font-size: 200%; font-weight: bold;color:#ff00d9 }
+p::first-line { color: #1A3A6B; }
+ 
+/* Placeholder de inputs */
+input::placeholder { color: #999; font-style: italic; }
+

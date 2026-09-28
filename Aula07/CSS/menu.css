@@ -1,0 +1,33 @@
+:root{
+    --escuro:#000;
+    --secundario:#0dc468e8;
+
+}
+
+
+
+li {
+  list-style: none;
+}
+ul {
+  display: flex;
+}
+a {
+  text-decoration: none;
+  color: var(--escuro);
+  padding: 10px;
+}
+
+a:hover {
+    color: var(--secundario);
+}
+a:focus{
+    border: #c90fb0 5px dotted;
+}
+.active::before{
+    content: "❤️";
+    border-bottom: #c90fb0 5px solid;
+    width: 100%; 
+    height: 3px;
+
+}

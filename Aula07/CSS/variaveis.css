@@ -1,0 +1,30 @@
+:root {
+ --cor-primaria: #000000;
+ --cor-secundaria: #1df766;
+ --cor-texto: #000000;
+ --fonte-principal: 'Calibri', sans-serif;
+ --espaco: 16px;
+}
+h1{
+    color: var(--cor-primaria);
+}
+p{
+    color: var(--cor-texto);
+}
+div .teste strong{
+  color: #ea00ff;
+}
+
+div{
+     background-color: var(--cor-secundaria); 
+    fallback: var(--cor-primaria , #f50000);
+}
+.btn-Primario{
+    background-color: blueviolet;
+}
+.btn-secundario{
+    color: var(--cor-texto)
+}
+.card{
+    color: var(--cor-primaria);
+}

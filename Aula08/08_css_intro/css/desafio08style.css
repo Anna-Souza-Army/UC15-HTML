@@ -1,0 +1,163 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+:root {
+  --azul: #1a3a6b;
+  --laranja: #f7941d;
+  --cinza: #f5f5f5;
+
+  --azul-claro: #3498db;
+  --azul-escuro: #0d1f3c;
+
+  --font-peq: 1.4rem;
+  --font-med: 1.6rem;
+  --font-g: 2.4rem;
+  --font-gg: 4rem;
+
+  --espaco-peq: 0.8rem;
+  --espaco-med: 1.6rem;
+  --espaco-grande: 3.2rem;
+  --espaco-grandao: 6.4rem;
+}
+
+body {
+  font-family: Calibri, sans-serif;
+  font-size: var(--font-med);
+
+  color: #333;
+  margin: 0;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, var(--azul), var(--azul-claro));
+
+  color: white;
+  padding: var(--espaco-med) var(--espaco-grande);
+}
+
+.hero {
+  height: 100vh;
+
+  background: radial-gradient(
+    circle at 30% 50%,
+    var(--azul-claro),
+    var(--azul-escuro)
+  );
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: var(--font-gg);
+}
+
+.cards {
+  display: flex;
+  gap: var(--espaco-med);
+  padding: var(--sp-xl) var(--espaco-grande);
+}
+
+.card {
+  flex: 1;
+  padding: var(--espaco-grande);
+  border: 2px solid #ddd;
+  border-radius: 8px;
+}
+
+.card:hover {
+  border-color: var(--laranja);
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Paleta de cores */
+
+.paleta {
+  display: flex;
+  gap: var(--espaco-med);
+  padding: var(--sp-xl) var(--espaco-grande);
+
+  flex-wrap: wrap;
+}
+
+.swatch {
+  width: 150px;
+  height: 150px;
+  border-radius: 8px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  padding: var(--espaco-peq);
+  color: white;
+  font-size: var(--font-peq);
+
+  transition: transform 0.2s ease;
+}
+
+.swatch:hover {
+  transform: scale(1.1);
+}
+
+.sw-azul {
+  background: var(--azul);
+}
+
+.sw-laranja {
+  background: var(--laranja);
+}
+
+/* Gradientes */
+
+.gradientes {
+  display: flex;
+  gap: var(--espaco-med);
+
+  padding: var(--sp-xl) var(--espaco-grande);
+}
+
+.grad {
+  width: 200px;
+  height: 150px;
+  border-radius: 8px;
+}
+
+.grad-linear {
+  background: linear-gradient(to right, var(--azul), var(--laranja));
+}
+
+.grad-diag {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.grad-radial {
+  background: radial-gradient(circle, #fff, var(--azul));
+}
+
+.grad-conic {
+  background: conic-gradient(var(--azul), var(--laranja), var(--azul));
+}
+
+/* Footer */
+
+footer {
+  background: var(--azul-escuro);
+  color: white;
+
+  padding: var(--sp-xl);
+  text-align: center;
+}

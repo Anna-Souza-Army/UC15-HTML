@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício Aula 08 - Espaçamento e Variáveis</title>
+    <link rel="stylesheet" href="css/exercicio2style.css">
+</head>
+<body>
+
+    <section>
+        <h1>Sistema de Espaçamento com REM</h1>
+        <p>Este layout utiliza variáveis CSS declaradas no <code>:root</code> para padronizar a tipografia e os espaçamentos de toda a página.</p>
+        
+        <p>A técnica de definir o <code>font-size</code> do <code>html</code> como 62.5% ajusta a base de cálculo do navegador. Com isso, 1rem passa a equivaler exatamente a 10px, o que facilita a conversão: 1.6rem = 16px, 3.2rem = 32px.</p>
+
+        <div class="card">
+            <h2>Estrutura do Card</h2>
+            <p>Este elemento possui um padding de 3.2rem (32px) e uma margem inferior de 1.6rem (16px), valores puxados diretamente das variáveis <code>--space-lg</code> e <code>--space-md</code>.</p>
+        </div>
+
+        <div class="card">
+            <h2>Testando a Escala Proporcional (Passo 8)</h2>
+            <p>Para testar o poder dessa abordagem, abra o arquivo <code>espacamento.css</code> e altere a regra <code>html { font-size: 62.5%; }</code> para <code>html { font-size: 50%; }</code>.</p>
+            <p>A base de cálculo mudará e 1rem passará a valer 8px. Como fontes, margens e paddings estão usando a unidade relativa rem, a interface inteira vai diminuir de tamanho de forma proporcional, sem a necessidade de reescrever o CSS de cada componente.</p>
+        </div>
+    </section>
+
+</body>
+</html>

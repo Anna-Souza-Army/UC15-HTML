@@ -1,0 +1,34 @@
+html{
+    font-size: 62.5%;
+}
+
+:root{
+     --space-xs: 0.4rem;
+     --space-sm: 0.8rem;
+     --space-md: 1.6rem;
+     --space-lg: 3.2rem;
+    --space-xl: 6.4rem;
+
+    --fonte-p: 1.4rem;
+    --fonte-md: 1.6rem;
+    --fonte-g: 2.4rem;
+    --fonte-xg: 3.2rem;
+
+}
+h1{
+    font-size: var(--fonte-xg);
+}
+h2{
+    font-size: var(--fonte-g);
+}
+p{
+    font-size: var(--fonte-p);
+}
+section{
+    padding: var(--space-xl); 
+}
+
+.card{
+    padding: var(--space-xl); margin-bottom: var(--fonte-md);
+}
+

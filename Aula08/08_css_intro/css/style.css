@@ -1,0 +1,20 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+.card{
+    width: 30%;
+    padding: 20px;
+    border: 2px solid #0d0acf;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    
+}
+.card h3{
+    margin-bottom: 20px;
+    color: rgb(15, 13, 11);
+}
+
+
+.card p{
+    margin-top: 15px;
+    line-height: 1.6;
+}

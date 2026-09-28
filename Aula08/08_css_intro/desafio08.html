@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 08 - CSS Avançado</title>
+    <link rel="stylesheet" href="css/desafio08style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Aula 08 - Desafio Prático</h2>
+    </header>
+
+    <section class="hero">
+        <div>
+            <h1>Dominando o Box Model e Variáveis CSS</h1>
+            <p>Role a página para ver a aplicação dos conceitos.</p>
+        </div>
+    </section>
+
+    <section class="cards">
+        <div class="card">
+            <h3>Card 1: Box-sizing</h3>
+            <p>O <code>box-sizing: border-box</code> garante que o padding e a borda não aumentem o tamanho total definido para o elemento.</p>
+        </div>
+        <div class="card">
+            <h3>Card 2: Variáveis e REM</h3>
+            <p>Os espaçamentos internos (padding) estão usando a variável <code>--sp-lg</code>. A fonte base foi ajustada para que 1rem = 10px.</p>
+        </div>
+        <div class="card">
+            <h3>Card 3: Efeito Hover</h3>
+            <p>Passe o mouse aqui. A borda muda para a cor laranja e uma sombra (box-shadow) é projetada, indicando interatividade.</p>
+        </div>
+    </section>
+
+    <section style="padding: var(--sp-xl) var(--sp-lg); background-color: var(--cinza);">
+        <h2>Demonstração de Margin Collapse</h2>
+        <p style="margin-bottom: 40px; background-color: #e0e0e0; padding: 10px;">
+            Este parágrafo tem <code>margin-bottom: 40px</code>.
+        </p>
+        <p style="margin-top: 30px; background-color: #e0e0e0; padding: 10px;">
+            Este parágrafo tem <code>margin-top: 30px</code>. A margem real entre eles é de 40px (a maior), e não 70px (a soma). Abra o DevTools para inspecionar.
+        </p>
+    </section>
+
+    <section class="paleta">
+        <div class="swatch sw-azul">
+            <strong>Azul Escuro</strong>
+            <span>HEX: #1A3A6B</span>
+            <span>RGB: (26, 58, 107)</span>
+            <span>HSL: (215, 61%, 26%)</span>
+        </div>
+        <div class="swatch sw-laranja">
+            <strong>Laranja</strong>
+            <span>HEX: #F7941D</span>
+            <span>RGB: (247, 148, 29)</span>
+            <span>HSL: (33, 93%, 54%)</span>
+        </div>
+        <div class="swatch" style="background: var(--cinza); color: #333; border: 1px solid #ccc;">
+            <strong>Cinza</strong>
+            <span>HEX: #F5F5F5</span>
+            <span>RGB: (245, 245, 245)</span>
+            <span>HSL: (0, 0%, 96%)</span>
+        </div>
+        <div class="swatch" style="background: var(--azul-claro);">
+            <strong>Azul Claro</strong>
+            <span>HEX: #3498DB</span>
+            <span>RGB: (52, 152, 219)</span>
+            <span>HSL: (204, 70%, 53%)</span>
+        </div>
+        <div class="swatch" style="background: var(--azul-escuro);">
+            <strong>Azul Muito Escuro</strong>
+            <span>HEX: #0D1F3C</span>
+            <span>RGB: (13, 31, 60)</span>
+            <span>HSL: (217, 64%, 14%)</span>
+        </div>
+    </section>
+
+    <section class="gradientes">
+        <div class="grad grad-linear" title="Linear para a direita"></div>
+        <div class="grad grad-diag" title="Linear diagonal 135deg"></div>
+        <div class="grad grad-radial" title="Radial círculo"></div>
+        <div class="grad grad-conic" title="Cônico"></div>
+    </section>
+
+    <footer>
+        <p>Desenvolvido para o Desafio 08 - Validação W3C concluída.</p>
+    </footer>
+
+</body>
+</html>

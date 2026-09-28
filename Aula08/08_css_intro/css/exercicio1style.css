@@ -1,0 +1,23 @@
+*, *::before, *::after { box-sizing: border-box; }
+body { font-family: Calibri, sans-serif; color: #333;
+       padding: 20px; }
+ 
+.container { display: flex; gap: 20px; flex-wrap: wrap; }
+ 
+.card {
+  width: 30%;           /* com border-box, inclui padding+border */
+  padding: 20px;
+  border: 2px solid #ddd;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+ 
+.card h3 {
+  margin-bottom: 20px; /* margin collapse com o p abaixo */
+  color: #1A3A6B;
+}
+ 
+.card p {
+  margin-top: 15px;   /* colapsa com os 20px do h3 → resultado: 20px */
+  line-height: 1.6;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explicando Seletores CSS</title>
+    <link rel="stylesheet" href="styles/meucss.css">
+    
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+        .bloco-exemplo { border: 1px solid #ccc; padding: 20px; margin-bottom: 30px; border-radius: 8px; }
+        h1 { color: #333; font-size: 22px; border-bottom: 2px solid #eee; padding-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+    <div class="bloco-exemplo">
+        <h1>1. Combinadores (Espaço, >, +, ~)</h1>
+        
+        <nav>
+            <strong>Navegação:</strong> 
+            <a href="/home">Home</a> | 
+            <a href="/sobre">Sobre</a>
+            <span>(Links sem o sublinhado padrão devido ao <code>nav a</code>)</span>
+        </nav>
+
+        <hr>
+
+        <p><strong>Lista de Filhos Diretos (<code>ul > li</code>):</strong> Terão marcadores em formato de disco.</p>
+        <ul>
+            <li>Item 1 (Primeiro filho: fica em negrito devido ao <code>li:first-child</code>)</li>
+            <li>Item 2
+                <ol>
+                    <li><i>Sub-item: Não é afetado por <code>ul > li</code> pois está dentro de uma "ol".</i></li>
+                </ol>
+            </li>
+            <li>Item 3 (Último filho: fica sem borda devido ao <code>li:last-child</code>)</li>
+        </ul>
+
+        <hr>
+
+        <h2>Título de Exemplo (Combinadores Irmãos)</h2>
+        <p>Este parágrafo é o <strong>irmão adjacente</strong> logo após o h2 (<code>h2 + p</code>). Sua fonte fica com 18px. Ele também ganha a cor vermelha escura (#600) por também ser considerado um irmão geral.</p>
+        
+        <p>Este parágrafo é um <strong>irmão geral</strong> (<code>h2 ~ p</code>). Ele não está colado no h2, mas vem depois dele. Portanto, ele ganha a cor vermelha escura (#600), mas não os 18px de fonte.</p>
+    </div>
+
+    <div class="bloco-exemplo">
+        <h1>2. Pseudo-classes de Estado e Pseudo-elementos</h1>
+        
+        <p><strong>Links (Hover, Focus, Active, ::before):</strong></p>
+        <ul>
+            <li><a href="https://exemplo.com">Link Seguro (HTTPS)</a> - Repare no ícone de "🔗" adicionado pelo <code>::before</code> porque o href começa com "https". Passe o mouse para ficar laranja (<code>:hover</code>), clique e segure para ficar vermelho (<code>:active</code>) e use a tecla "Tab" do teclado para ver a borda azul (<code>:focus</code>).</li>
+            <li><a href="http://inseguro.com">Link Comum (HTTP)</a> - Não recebe o ícone de corrente pois não começa com "https".</li>
+        </ul>
+
+        <p><strong>Inputs (Focus, ::placeholder):</strong></p>
+        <input type="text" placeholder="Clique aqui para testar o foco..." size="40"> 
+        <br><small>O texto placeholder está em itálico e cinza. Ao clicar no campo, a borda fica azul (<code>input:focus</code>).</small>
+    </div>
+
+    <div class="bloco-exemplo">
+        <h1>3. Pseudo-elementos Extras (::after, ::first-letter, ::first-line) e Negação (:not)</h1>
+        
+        <p><strong>Uso do ::after:</strong></p>
+        <p>Plano Avançado: <span class="preco">R$ 99,90</span></p> 
+        <small>(A palavra " /mês" é inserida magicamente pelo CSS usando o <code>.preco::after</code>)</small>
+
+        <hr>
+
+        <p><strong>Uso de Letra Capital, Primeira Linha e Negação:</strong></p>
+        
+        <p class="intro">Este é o parágrafo de introdução (classe <code>.intro</code>). Repare que a primeira letra "E" está gigante e em negrito (<code>::first-letter</code>). Além disso, a primeira linha inteira deste texto ficará em um tom de azul escuro (<code>::first-line</code>). Se você redimensionar a janela, verá a cor azul se ajustar à primeira linha visível.</p>
+
+        <p>Este é um parágrafo comum. Como ele <strong>não tem</strong> a classe "intro", ele sofre a regra da negação <code>p:not(.intro)</code> e tem sua fonte reduzida para 14px. Ele ainda recebe o estilo da primeira letra grande e da primeira linha azul, pois essas regras foram aplicadas de forma global para a tag 'p' no CSS.</p>
+    </div>
+
+    <div class="bloco-exemplo">
+        <h1>4. Posição em Tabelas (nth-child)</h1>
+        <p>Exemplo de tabela zebrada usando <code>tr:nth-child(even)</code> e <code>tr:nth-child(odd)</code>:</p>
+        
+        <table border="1" cellpadding="10" cellspacing="0" width="100%">
+            <tbody>
+                <tr>
+                    <td>1. Linha Ímpar (odd) - Fundo branco</td>
+                </tr>
+                <tr>
+                    <td>2. Linha Par (even) - Fundo cinza (#757575)</td>
+                </tr>
+                <tr>
+                    <td>3. Linha Ímpar (odd) - Fundo branco</td>
+                </tr>
+                <tr>
+                    <td>4. Linha Par (even) - Fundo cinza (#757575)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

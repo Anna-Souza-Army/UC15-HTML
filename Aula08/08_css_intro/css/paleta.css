@@ -1,0 +1,32 @@
+:root{
+    --azul:  #1A3A6B;
+    --laranja: #F7941D;
+ --cinza-claro: #F5F5F5; --branco: #FFFFFF; --texto: #333333;
+
+}
+
+.swatch{
+     width: 150px;
+    height: 150px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.swatch:hover {
+ transform: scale(1.05);
+ box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+ 
+.grandiente{
+    .grad-1{background: linear-gradient(to right, var(--azul), var(--laranja));}
+    .grad-1{background: linear-gradient(135 deg, #667eea, #764ba2);}
+    .grad-3{background: linear-gradient(circle, #fff var(--azul));}
+    .grad-4{background: conic-gradient(var(--azul)var(--laranja)var(--azul));}
+}
+
+ 

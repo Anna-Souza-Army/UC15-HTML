@@ -1,0 +1,21 @@
+/* Definir variáveis no :root (global) */
+:root {
+  --cor-primaria: #1A3A6B;
+  --cor-secundaria: #F7941D;
+  --cor-texto: #333333;
+  --fonte-principal: 'Calibri', sans-serif;
+  --espaco: 16px;
+}
+ 
+/* Usar variáveis com var() */
+h1 {
+  color: var(--cor-primaria);
+  font-family: var(--fonte-principal);
+  margin-bottom: var(--espaco);
+}
+ 
+.botao {
+  background: var(--cor-secundaria);
+  color: white;
+  padding: var(--espaco);
+}
