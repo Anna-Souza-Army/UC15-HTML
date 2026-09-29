@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aula 10 - Posicionamento e Flutuação</title>
+    <link rel="stylesheet" href="css/styyle.css" />
+  </head>
+  <body>
+    <header class="header-fixo">
+      <nav>
+        <strong>Position: fixed / sticky</strong> (z-index: 1000)
+      </nav>
+    </header>
+
+    <main class="container-principal">
+      <section class="bloco-aula">
+        <h2>1. Fluxo Normal do Documento</h2>
+        <p>
+          Elementos de bloco ocupam 100% da largura e empilham verticalmente.
+        </p>
+        <div class="bloco">Elemento DIV (Bloco)</div>
+        <div class="bloco">Elemento DIV (Bloco)</div>
+
+        <p>Elementos inline ficam na mesma linha.</p>
+        <span class="inline">Elemento SPAN (Inline)</span>
+        <strong class="inline">Elemento STRONG (Inline)</strong>
+        <a href="#" class="inline">Elemento A (Inline)</a>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>2. Float e Clearfix (Layout Legado)</h2>
+        <p>O texto flui ao redor de elementos com float.</p>
+
+        <div class="container-clearfix clearfix">
+          <div class="box-float imagem">Float Left</div>
+          <p>
+            Este texto está ao redor do elemento flutuante. Se não usarmos o
+            clearfix no container pai, ele colapsaria e ficaria com altura zero
+            assim que o texto acabasse, vazando os elementos flutuantes para
+            fora do layout. O método ::after limpa o float (clear: both) e
+            garante a estrutura correta.
+          </p>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>3. Position: Relative e Absolute</h2>
+        <p>
+          O relative desloca o elemento de sua posição original, mas preserva o
+          espaço. O absolute sai do fluxo e busca o ancestral posicionado mais
+          próximo.
+        </p>
+
+        <div class="container-referencia">
+          <p>Pai (position: relative)</p>
+
+          <div class="elemento-relative">
+            Filho (position: relative; top: 20px; left: 30px)
+          </div>
+
+          <div class="badge">
+            Badge Absolute
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>4. Empilhamento com z-index</h2>
+        <p>
+          Controla quem fica na frente. Requer position diferente de static.
+        </p>
+
+        <div class="container-zindex">
+          <div class="camada camada-1">z-index: 1 (Fundo)</div>
+          <div class="camada camada-2">z-index: 100 (Meio)</div>
+          <div class="camada camada-3">z-index: 1000 (Frente)</div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>5. Centralização Clássica (Absolute + Transform)</h2>
+        <div class="container-centralizacao">
+          <div class="item-centralizado">
+            Centralizado (top: 50%, left: 50%, translate)
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>6. Casos Práticos: Tooltip</h2>
+        <div class="tooltip-container">
+          Passe o mouse aqui
+          <span class="tooltip-text"
+            >Informação extra (absolute)</span
+          >
+        </div>
+      </section>
+    </main>
+
+    <a href="#" class="back-to-top">Topo</a>
+  </body>
+</html>

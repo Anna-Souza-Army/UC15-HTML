@@ -1,0 +1,13 @@
+.coluna{
+    float: left; 
+    width: 33.333%;
+    padding: 20px;
+    box-sizing: border-box;
+
+}
+
+.clearfix::after{
+    content: "";
+    display: table;
+    clear: both;
+}

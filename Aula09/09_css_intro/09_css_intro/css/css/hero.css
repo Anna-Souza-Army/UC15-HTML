@@ -4,12 +4,15 @@ body{
 
 .hero{
     height: 100vh;
-    background-image: linear-gradient(#26b3c5(0,0,0, 0.6), #470657(0,0,0, 0.6)), 
-    url(img.stay1..jpg);
+    background: linear-gradient(#26b3c5(0,0,0, 0.6), #52d4ad(0,0,0, 0.6));
+    background-image:  url(../../img-han-1..jpg);
     background-size: cover;
     background-position: center;
 
     color: #ffffff(205, 228, 255, 0.952);
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .hero-content{
@@ -26,5 +29,48 @@ body{
     font-size: 1.2rem;
     margin-bottom: 30px;
     line-height: 1.6;
-    text-shadow: 0 1px  5px  #26b3c5(0,0,0 0.8);
+    text-shadow: 0 1px  5px  #26b3c5(0,0,0 0.5);
+}
+
+.botoes{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btn{
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: #7e178b;
+    cursor: pointer;
+}
+
+.btn-primary{
+    background-color: rgb(54, 3, 95);
+    color: white;
+    box-shadow: 0 4px  6px  #050305(26,58,107, 0.4);
+}
+
+.btn-secondary{
+    background-color: transparent;
+    color: #050305;
+    border: 2px solid #ffffff;
+    box-shadow: 0 4px  6px  #050305(0,0,0 0.4);
+}
+
+.btn-primary:hover, .btn-secondary:hover{
+    transform: translateY(-2px);
+}
+
+.btn-primary:hover{
+    box-shadow: 0 8px 15px #7e178b(26, 58, 107, 0.6);
+}
+
+.btn-secondary{
+    background-color: #470639 (255, 255, 255, 0.1);
+    box-shadow: 0 8px  15px  #470639(0, 0, 0, 0.6);
 }

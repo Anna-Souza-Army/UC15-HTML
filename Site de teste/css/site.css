@@ -44,3 +44,22 @@ body{
 a{
      text-decoration: none;
 }
+.pinyon-script-regular {
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+header{
+     position: fixed;
+     top: 0;
+     width: 100%;
+     z-index: 1000;
+     background: var(--cor-secundaria);
+     color: #ffffff;
+     padding: 1rem 2rem;
+}
+
+body{
+     padding-top: 70px;
+}
