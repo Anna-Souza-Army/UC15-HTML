@@ -1,0 +1,20 @@
+:root{
+--cor-primaria: #000000;
+ --cor-secundaria: #1df766;
+--cor-texto: #000000;
+--fonte-principal: 'Calibri', sans-serif;
+--espaco: 16px;
+}
+
+.fonte-nome {
+  font-family: "Pinyon Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.class-logo{
+  color: rgb(36, 3, 30);
+}
+
+li a:hover{
+  color: #1df766;
+}
