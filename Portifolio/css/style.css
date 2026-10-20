@@ -1,0 +1,76 @@
+h1{
+    background: #7f00ff;
+    color: white;
+    text-align: center;
+    padding: 5px;
+
+}
+h1:hover{
+    background: #00c6ff ;
+}
+
+h1{
+ font-family: "Eagle Lake", serif;
+  font-weight: 200;
+  font-style: normal;
+}
+ul{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    
+}
+
+ul li{
+    
+    color: black;
+    margin: 5px 30px;
+    list-style: none;
+ 
+
+}
+
+ul li:hover{
+    color: blueviolet;
+}
+
+ul li{
+  font-family: "Eagle Lake", serif;
+  font-weight: 50;
+  font-style: normal;
+}
+
+@property --angulo {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+.btn-glow{
+    padding: 12px 28px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(var(--angulo),#00c6ff,#7f00ff);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    position: relative;
+    transition: 0.4s;
+    animation: gradienteGirar 5s linear infinite;
+}
+.btn-glow:hover{
+    box-shadow: 0 0 20px
+    rgba(127, 0, 255, 0.0);
+    transform: translateY(-2px);
+
+}
+
+@keyframes gradienteGirar {
+    from {
+        --angulo: 0deg;
+    }
+
+    to {
+        --angulo: 360deg;
+    }
+}
