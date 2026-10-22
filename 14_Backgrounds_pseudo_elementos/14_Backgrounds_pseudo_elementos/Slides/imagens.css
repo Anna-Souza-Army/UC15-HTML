@@ -1,0 +1,118 @@
+:root {
+    --azul: #1A3A6B;
+    --laranja: #F7941D;
+    --fundo: #f4f7f6;
+    --texto: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    padding-bottom: 50px;
+}
+
+.header-aula {
+    background-color: var(--azul);
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.exemplo-card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.exemplo-card h2 {
+    color: var(--laranja);
+    margin-bottom: 10px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.exemplo-card > p {
+    margin-bottom: 25px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* =========================================
+   ESTILOS: IMAGEM DE CONTEÚDO (HTML)
+   ========================================= */
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.perfil img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--azul);
+}
+
+.perfil-info h3 {
+    color: var(--azul);
+    margin-bottom: 4px;
+}
+
+.perfil-info span {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   ESTILOS: IMAGEM DECORATIVA (CSS)
+   ========================================= */
+.banner-decorativo {
+    height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    
+    /* A imagem de fundo e o overlay escuro são definidos inteiramente no CSS */
+    background: linear-gradient(rgba(26,58,107,0.75), rgba(26,58,107,0.9)),
+                url('https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=800&q=80') center/cover no-repeat;
+}
+
+.banner-decorativo h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.banner-decorativo p {
+    font-size: 1.1rem;
+    color: #e2e8f0;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula - Pseudo-elementos</title>
+    <link rel="stylesheet" href="pseudoelementos.css">
+</head>
+<body>
+
+    <header class="header-aula">
+        <h1>Pseudo-elementos ::before e ::after</h1>
+        <p>Inspecione os elementos no navegador para ver o código CSS gerando visuais sem alterar o HTML.</p>
+    </header>
+
+    <main class="container-principal">
+        <div class="grid-exemplos">
+            
+            <section class="card">
+                <h2 class="titulo-decorado">Linha Decorativa</h2>
+                <p>O título acima tem uma linha laranja gerada via <code>::after</code>. O display foi configurado como block e inserimos margem para separar do texto principal. Nenhuma tag extra foi escrita no HTML.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="titulo-decorado">Aspas de Depoimento</h2>
+                <blockquote class="depoimento">
+                    O CSS faz o trabalho pesado da estética visual. Se um elemento não tem valor semântico e serve apenas como decoração, ele deve viver no CSS.
+                </blockquote>
+                <p>O ícone de aspas gigantes foi injetado pelo <code>::before</code> através da propriedade <code>content: '"'</code>, usando posicionamento absoluto.</p>
+            </section>
+
+            <section class="card">
+                <h2 class="titulo-decorado">Overlay em Imagens</h2>
+                
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=600&q=80" alt="Código na tela">
+                    <span class="img-legenda">Contraste Garantido</span>
+                </div>
+                
+                <p>O degradê preto na base da imagem é um <code>::after</code> com <code>inset: 0</code> e gradiente. Ele permite que o texto branco fique legível independente da foto que estiver no fundo.</p>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>

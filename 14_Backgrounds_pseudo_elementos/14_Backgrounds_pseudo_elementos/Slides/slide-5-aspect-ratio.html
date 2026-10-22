@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula - Propriedade aspect-ratio</title>
+    <link rel="stylesheet" href="aspect-ratio.css">
+</head>
+<body>
+
+    <header class="header-aula">
+        <h1>Propriedade aspect-ratio</h1>
+        <p>Garantindo proporções perfeitas sem depender de hacks numéricos ou calculos de padding.</p>
+    </header>
+
+    <main class="container-principal">
+        <div class="grid-exemplos">
+            
+            <section class="card">
+                <h3>16:9 (Vídeos)</h3>
+                <div class="video-container">
+                    <span>Espaço reservado (16:9)</span>
+                </div>
+                <p>Muito utilizado para iframes do YouTube. O container preenche 100% da largura da coluna e o navegador calcula a altura automaticamente para fechar a proporção 16:9.</p>
+            </section>
+
+            <section class="card">
+                <h3>1:1 (Avatar Quadrado)</h3>
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=300&q=80" alt="Avatar do usuário" class="avatar">
+                <p>Trava a altura no mesmo valor da largura. Isso facilita a aplicação do border-radius de 50% para transformar a imagem em um círculo exato.</p>
+            </section>
+
+            <section class="card">
+                <h3>4:3 (Foto Clássica)</h3>
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=80" alt="Paisagem" class="foto">
+                <p>Formato de fotografia convencional. Aqui entra a regra de ouro: aspect-ratio define o tamanho da caixa, e object-fit: cover garante que a foto preencha o espaço sem distorcer.</p>
+            </section>
+
+            <section class="card">
+                <h3>3:2 (Imagens de Card)</h3>
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&q=80" alt="Equipamentos" class="card-img">
+                <p>Mantém as imagens do grid de conteúdo alinhadas. Mesmo que você faça upload de fotos em tamanhos variados, a grade visual da sua interface permanecerá consistente.</p>
+            </section>
+
+        </div>
+    </main>
+
+</body>
+</html>

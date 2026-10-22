@@ -1,0 +1,352 @@
+:root {
+    --laranja: #f7941d;
+    --laranja-escuro: #d67a12;
+    --escuro: #2c3e50;
+    --fundo: #fdfdfd;
+    --texto: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    padding-bottom: 60px;
+}
+
+.header-aula {
+    background-color: var(--laranja);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.container-principal {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.bloco-aula {
+    background: white;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    color: var(--laranja-escuro);
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.grid-exemplos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+.exemplo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    min-width: 150px;
+}
+
+small {
+    color: #777;
+    font-family: monospace;
+    font-size: 0.85rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.display-block {
+    display: block;
+    margin-top: 10px;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+    background: var(--escuro);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.btn {
+    background: var(--escuro);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* =========================================
+   1. KEYFRAMES BÁSICOS
+   ========================================= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0% {
+        transform: translateY(0);
+    }
+
+    40% {
+        transform: translateY(-30px);
+    }
+
+    60% {
+        transform: translateY(-15px);
+    }
+
+    80% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+.anim-fade-in {
+    animation: fadeIn 1.5s ease-out;
+}
+
+.anim-bounce {
+    animation: bounce 2s ease infinite;
+}
+
+/* =========================================
+   2. SUB-VALORES DE ANIMAÇÃO
+   ========================================= */
+
+@keyframes slideRight {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(100px);
+        background-color: var(--laranja);
+    }
+}
+
+/* fill-mode: forwards preserva o estado do 100% da animação */
+.hover-forwards:hover {
+    animation: slideRight 1s ease forwards;
+}
+
+/* delay: aguarda 1 segundo antes de disparar */
+.hover-delay:hover {
+    animation: slideRight 1s ease 1s forwards;
+}
+
+/* direction: alternate faz a animação ir e voltar continuamente */
+.hover-alternate:hover {
+    animation: slideRight 1s ease infinite alternate;
+}
+
+/* =========================================
+   3. LOADERS CSS
+   ========================================= */
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #eee;
+    border-top-color: var(--laranja);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    80%,
+    100% {
+        transform: scale(0);
+    }
+
+    40% {
+        transform: scale(1);
+    }
+}
+
+.dots-loader {
+    display: flex;
+    gap: 6px;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    background-color: var(--laranja);
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse 1.4s ease-in-out infinite;
+}
+
+/* Delays escalonados criam o efeito de onda */
+.dot:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.dot:nth-child(2) {
+    animation-delay: 0.16s;
+}
+
+.dot:nth-child(3) {
+    animation-delay: 0.32s;
+}
+
+/* =========================================
+   4. EFEITOS EXTRAS PARA UI/UX
+   ========================================= */
+
+/* Efeito de Tremor (Feedback negativo para validação) */
+@keyframes shake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    10%,
+    30%,
+    50%,
+    70%,
+    90% {
+        transform: translateX(-5px);
+    }
+
+    20%,
+    40%,
+    60%,
+    80% {
+        transform: translateX(5px);
+    }
+}
+
+.anim-shake:hover {
+    animation: shake 0.5s ease;
+    background-color: #e74c3c;
+}
+
+/* Pulso de coração (Destaque visual contínuo) */
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.3);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.15);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+}
+
+.heart {
+    font-size: 50px;
+    color: #e74c3c;
+}
+
+.anim-heartbeat {
+    animation: heartbeat 1.5s infinite;
+}
+
+/* Máquina de Escrever (mexendo com a largura e o cursor) */
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+.typing-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.anim-typing {
+    font-family: monospace;
+    font-size: 1.5rem;
+    color: var(--escuro);
+    white-space: nowrap;
+    /* Evita quebra de linha */
+    overflow: hidden;
+    /* Esconde o texto que ultrapassa a largura */
+    border-right: 3px solid var(--laranja);
+    /* steps() quebra a animação em quadros fixos, baseados na quantidade de caracteres */
+    animation:
+        typing 3s steps(30) alternate infinite,
+        blink 0.5s step-end infinite alternate;
+}

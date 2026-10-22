@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aula - CSS Animations e Keyframes</title>
+    <link rel="stylesheet" href="style2.css" />
+  </head>
+  <body>
+    <header class="header-aula">
+      <h1>Animações CSS com @keyframes</h1>
+      <p>
+        Demonstração de estágios múltiplos, propriedades de animação e loaders.
+      </p>
+    </header>
+
+    <main class="container-principal">
+      <section class="bloco-aula">
+        <h2>1. @keyframes Básicos (Estágios)</h2>
+        <div class="grid-exemplos">
+          <div class="exemplo">
+            <div class="box anim-fade-in">Fade In</div>
+            <small>from / to</small>
+          </div>
+          <div class="exemplo">
+            <div class="box anim-bounce">Bounce</div>
+            <small>0% a 100%</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>2. Controle de Propriedades e Sub-valores</h2>
+        <p>
+          Passe o mouse nas caixas abaixo para ativar as animações e observar os
+          comportamentos específicos.
+        </p>
+        <div class="grid-exemplos">
+          <div class="exemplo">
+            <div class="box hover-forwards">Forwards</div>
+            <small>Mantém o estado final</small>
+          </div>
+          <div class="exemplo">
+            <div class="box hover-delay">Delay 1s</div>
+            <small>Espera antes de iniciar</small>
+          </div>
+          <div class="exemplo">
+            <div class="box hover-alternate">Alternate</div>
+            <small>Vai e volta de forma fluida</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>3. Loaders CSS (Sem JavaScript e Sem Imagens)</h2>
+        <div class="grid-exemplos">
+          <div class="exemplo">
+            <div class="spinner"></div>
+            <small>Rotate Infinito</small>
+          </div>
+          <div class="exemplo">
+            <div class="dots-loader">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <small>Scale + Delays sequenciais</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>4. Efeitos Extras para UI/UX</h2>
+        <p>Animações prontas</p>
+        <div class="grid-exemplos">
+          <div class="exemplo">
+            <button class="btn anim-shake">Erro de Senha</button>
+            <small>Efeito Shake (Tremor)</small>
+          </div>
+          <div class="exemplo">
+            <div class="heart anim-heartbeat">♥❤️</div>
+            <small>Heartbeat (Pulso contínuo) quero ver isso no projeto</small>
+          </div>
+        </div>
+
+        <div class="typing-container">
+          <div class="anim-typing">Desenvolvimento Front-end...</div>
+        </div>
+        <small class="text-center display-block"
+          >Efeito Typing (steps + overflow oculto)</small
+        >
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,139 @@
+:root {
+    --azul: #1A3A6B;
+    --laranja: #F7941D;
+    --fundo: #f4f7f6;
+    --texto: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    padding-bottom: 50px;
+}
+
+.header-aula {
+    background-color: var(--laranja);
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.header-aula p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #fff;
+}
+
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.grid-exemplos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.card p {
+    color: #475569;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   1. LINHA DECORATIVA (::after)
+   ========================================= */
+.titulo-decorado {
+    color: var(--azul);
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.titulo-decorado::after {
+    content: ""; /* Obrigatório para o pseudo-elemento existir */
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: var(--laranja);
+    margin-top: 10px;
+}
+
+/* =========================================
+   2. ASPAS DE DEPOIMENTO (::before)
+   ========================================= */
+.depoimento {
+    position: relative;
+    padding-left: 40px;
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.depoimento::before {
+    content: '"'; /* Injeção de texto via CSS */
+    position: absolute;
+    left: 0;
+    top: -10px;
+    font-size: 5rem;
+    color: var(--laranja);
+    opacity: 0.3;
+    font-family: Georgia, serif;
+}
+
+/* =========================================
+   3. OVERLAY ESCURO (::after)
+   ========================================= */
+.card-img-wrapper {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    height: 200px;
+    margin-bottom: 15px;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.card-img-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0; /* Atalho para top/right/bottom/left: 0 */
+    /* Gradiente que vai do transparente no topo ao preto na base */
+    background: linear-gradient(transparent 40%, rgba(0, 0, 0, 0.8));
+    pointer-events: none; /* Garante que o ::after não bloqueie cliques na imagem */
+}
+
+.img-legenda {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    z-index: 1; /* Coloca o texto acima do overlay */
+}

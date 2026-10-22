@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula - Controle de Imagens com object-fit</title>
+    <link rel="stylesheet" href="object-fit.css">
+</head>
+<body>
+
+    <header class="header-aula">
+        <h1>Propriedade object-fit</h1>
+        <p>Observe como a imagem original reage ao ser forçada dentro de uma caixa com largura (300px) e altura (200px) fixas.</p>
+    </header>
+
+    <main class="container-principal">
+        <div class="grid-exemplos">
+            
+            <div class="card">
+                <h3>cover</h3>
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&q=80" alt="Cachorro" class="fit-cover">
+                <p>Preenche todo o espaço da caixa. Corta as sobras para não distorcer a imagem. Padrão ideal para cards, galerias e banners.</p>
+            </div>
+
+            <div class="card">
+                <h3>contain</h3>
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&q=80" alt="Cachorro" class="fit-contain">
+                <p>Mostra a imagem inteira sem fazer cortes. Cria faixas vazias (visíveis aqui pelo fundo cinza) se a proporção não bater. Padrão para logos.</p>
+            </div>
+
+            <div class="card">
+                <h3>fill (Padrão)</h3>
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&q=80" alt="Cachorro" class="fit-fill">
+                <p>Estica ou espreme a imagem para forçar o preenchimento exato da caixa. Causa distorção visual severa. Evite usar.</p>
+            </div>
+
+            <div class="card">
+                <h3>none</h3>
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&q=80" alt="Cachorro" class="fit-none">
+                <p>Ignora o redimensionamento da caixa e renderiza a imagem no seu tamanho real, exibindo apenas a parte que couber no centro.</p>
+            </div>
+
+            <div class="card">
+                <h3>scale-down</h3>
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&q=80" alt="Cachorro" class="fit-scale-down">
+                <p>Compara o comportamento do "none" e do "contain" e aplica aquele que resultar no menor tamanho de imagem final.</p>
+            </div>
+
+            <div class="card">
+                <h3>cover + object-position</h3>
+                <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?w=600&q=80" alt="Cachorro" class="fit-position">
+                <p>Usa o "cover", mas altera o eixo de foco padrão (centro) para o topo. Passe o mouse na imagem para ver a posição mudando para a base.</p>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

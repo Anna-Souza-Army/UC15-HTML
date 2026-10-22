@@ -1,0 +1,119 @@
+:root {
+    --azul: #1A3A6B;
+    --laranja: #F7941D;
+    --fundo: #f4f7f6;
+    --texto: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    padding-bottom: 50px;
+}
+
+.header-aula {
+    background-color: var(--azul);
+    color: white;
+    padding: 25px 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.header-aula p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #e2e8f0;
+}
+
+.container-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.grid-exemplos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 20px;
+    width: 350px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card h3 {
+    color: var(--laranja);
+    margin-bottom: 15px;
+    width: 100%;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 10px;
+    text-align: left;
+}
+
+.card p {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+/* Configuração base da tag <img> para evidenciar 
+   a diferença entre a caixa e o conteúdo real 
+*/
+.card img {
+    width: 300px;
+    height: 200px;
+    background-color: #cbd5e1;
+    border: 2px dashed #94a3b8;
+    border-radius: 4px;
+}
+
+/* Aplicação direta das propriedades listadas no slide */
+.fit-cover {
+    object-fit: cover;
+}
+
+.fit-contain {
+    object-fit: contain;
+}
+
+.fit-fill {
+    object-fit: fill;
+}
+
+.fit-none {
+    object-fit: none;
+}
+
+.fit-scale-down {
+    object-fit: scale-down;
+}
+
+/* Demonstração de deslocamento do eixo de corte */
+.fit-position {
+    object-fit: cover;
+    object-position: center top;
+    transition: object-position 0.6s ease-in-out;
+    cursor: pointer;
+}
+
+.fit-position:hover {
+    object-position: center bottom;
+}

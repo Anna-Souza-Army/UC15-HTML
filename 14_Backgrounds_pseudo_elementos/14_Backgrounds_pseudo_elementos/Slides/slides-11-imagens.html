@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula - Imagens de Conteúdo vs Decorativas</title>
+    <link rel="stylesheet" href="imagens.css">
+</head>
+<body>
+
+    <header class="header-aula">
+        <h1>Imagens: HTML vs CSS</h1>
+        <p>Inspecione o código para entender quando usar a tag &lt;img&gt; e quando aplicar backgrounds no CSS.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="exemplo-card">
+            <h2>Imagem de Conteúdo (HTML)</h2>
+            <p>Usada para elementos que carregam significado. O leitor de tela lê o atributo <code>alt</code> e o Google indexa a imagem para SEO.</p>
+            
+            <div class="perfil">
+                <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150&q=80" alt="Foto de perfil de um homem jovem com semblante sério">
+                <div class="perfil-info">
+                    <h3>Usuário Exemplo</h3>
+                    <span>Desenvolvedor Front-end</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="exemplo-card">
+            <h2>Imagem Decorativa (CSS)</h2>
+            <p>Usada exclusivamente para o design. Os leitores de tela e os motores de busca ignoram a imagem, focando apenas no texto contido na div.</p>
+            
+            <div class="banner-decorativo">
+                <h3>Título do Banner</h3>
+                <p>O fundo escuro é apenas textura visual.</p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

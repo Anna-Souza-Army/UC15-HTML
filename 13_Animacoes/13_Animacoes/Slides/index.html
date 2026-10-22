@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animações e Transformações CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header-aula">
+      <h1>Transitions e Transforms CSS</h1>
+      <p>Passe o mouse sobre os elementos para visualizar os efeitos.</p>
+    </header>
+
+    <main class="container-principal">
+      <section class="bloco-aula">
+        <h2>1. Transitions (Animação Automática)</h2>
+        <div class="grid-exemplos">
+          <div class="exemplo">
+            <p>Propriedades Específicas</p>
+            <button class="btn-transition-especifico">Hover me</button>
+            <small>background 0.3s, transform 0.3s</small>
+          </div>
+          <div class="exemplo">
+            <p>Propriedade ALL</p>
+            <button class="btn-transition-all">Hover me</button>
+            <small>all 0.3s ease</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>2. Timing Functions (Curvas de Animação)</h2>
+        <p>
+          Passe o mouse na área cinza abaixo para comparar as velocidades
+          simultaneamente.
+        </p>
+        <div class="track-container">
+          <div class="track-box ease">ease (padrão)</div>
+          <div class="track-box linear">linear</div>
+          <div class="track-box ease-in">ease-in</div>
+          <div class="track-box ease-out">ease-out</div>
+          <div class="track-box bounce">cubic-bezier (bounce)</div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>3. Transform 2D (Mover, Escalar, Girar, Inclinar)</h2>
+        <div class="grid-exemplos">
+          <div class="exemplo">
+            <div class="box t-translate">TranslateX</div>
+            <small>translateX(50px)</small>
+          </div>
+          <div class="exemplo">
+            <div class="box t-scale">Scale</div>
+            <small>scale(1.2)</small>
+          </div>
+          <div class="exemplo">
+            <div class="box t-rotate">Rotate</div>
+            <small>rotate(45deg)</small>
+          </div>
+          <div class="exemplo">
+            <div class="box t-skew">Skew</div>
+            <small>skewX(15deg)</small>
+          </div>
+          <div class="exemplo">
+            <div class="box t-combined">Múltiplos</div>
+            <small>translate, rotate e scale</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>4. Transform Origin (Ponto de Referência)</h2>
+        <div class="grid-exemplos">
+          <div class="exemplo">
+            <div class="box origin-center">Center</div>
+            <small>center center (padrão)</small>
+          </div>
+          <div class="exemplo">
+            <div class="box origin-topleft">Top Left</div>
+            <small>top left</small>
+          </div>
+          <div class="exemplo">
+            <div class="box origin-bottom">Bottom</div>
+            <small>0% 100%</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="bloco-aula">
+        <h2>5. Transform 3D e Perspectiva</h2>
+        <div class="grid-exemplos perspective-container">
+          <div class="exemplo">
+            <div class="box t-rotateX">Rotate X</div>
+            <small>rotateX(45deg)</small>
+          </div>
+          <div class="exemplo">
+            <div class="box t-rotateY">Rotate Y</div>
+            <small>rotateY(45deg)</small>
+          </div>
+          <div class="exemplo">
+            <div class="box t-translateZ">Translate Z</div>
+            <small>translateZ(50px)</small>
+          </div>
+        </div>
+
+        <h3 class="subtitulo">Efeito Prático: Flip Card</h3>
+        <div class="flip-card-container">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">Frente do Card</div>
+            <div class="flip-card-back">Verso do Card (Hidden)</div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

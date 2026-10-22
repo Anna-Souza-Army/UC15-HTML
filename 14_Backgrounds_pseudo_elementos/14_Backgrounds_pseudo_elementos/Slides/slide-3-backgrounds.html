@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula - Backgrounds Avançados e Masks</title>
+    <link rel="stylesheet" href="backgrounds.css">
+</head>
+<body>
+
+    <header class="header-aula">
+        <h1>Backgrounds Avançados e Mask-Image</h1>
+        <p>Inspecione os elementos no DevTools para ativar e desativar as camadas de background e as máscaras.</p>
+    </header>
+
+    <main class="container-principal">
+
+        <section class="bloco-aula">
+            <h2>1. Múltiplos Backgrounds (Camadas)</h2>
+            <p>O CSS processa os backgrounds do primeiro (mais acima) para o último (mais ao fundo). Abaixo temos: um overlay escuro de gradiente + um padrão de pontos (SVG) + a imagem real de fundo.</p>
+            
+            <div class="hero">
+                <h2>Conteúdo do Hero</h2>
+                <p>O texto permanece legível graças ao overlay de gradiente escuro.</p>
+            </div>
+        </section>
+
+        <section class="bloco-aula">
+            <h2>2. Mask-Image com Gradiente (Desvanecimento)</h2>
+            <p>A propriedade mask-image usa um gradiente de preto para transparente. Onde é preto, a imagem aparece; onde é transparente, a imagem some.</p>
+            
+            <div class="exemplo-mask">
+                <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=600&q=80" alt="Código fonte" class="foto">
+            </div>
+        </section>
+
+        <section class="bloco-aula">
+            <h2>3. Mask-Image com Arquivo SVG</h2>
+            <p>Podemos usar um arquivo SVG como molde. A imagem de fundo assumirá exatamente a forma desenhada no vetor. Isso é útil para formatos irregulares, logos ou silhuetas.</p>
+            
+            <div class="exemplo-mask">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80" alt="Notebook" class="avatar">
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

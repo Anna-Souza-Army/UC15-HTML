@@ -1,0 +1,265 @@
+:root {
+  --azul: #1a3a6b;
+  --laranja: #f7941d;
+  --fundo: #f4f7f6;
+  --texto: #333;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: var(--fundo);
+  color: var(--texto);
+  padding-bottom: 50px;
+}
+
+.header-aula {
+  background-color: var(--azul);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.container-principal {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.bloco-aula {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  color: var(--azul);
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.subtitulo {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: var(--texto);
+}
+
+.grid-exemplos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.exemplo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 150px;
+  text-align: center;
+}
+
+small {
+  color: #666;
+  font-family: monospace;
+}
+
+/* 1. Transitions */
+.btn-transition-especifico {
+  background: var(--azul);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  /* Transição aplicada no estado normal */
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.btn-transition-especifico:hover {
+  background: var(--laranja);
+  transform: translateY(-5px);
+}
+
+.btn-transition-all {
+  background: var(--azul);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  /* Caminho curto */
+  transition: all 0.3s ease;
+}
+
+.btn-transition-all:hover {
+  background: var(--laranja);
+  transform: translateY(-5px) scale(1.05);
+  border-radius: 20px;
+}
+
+/* 2. Timing Functions */
+.track-container {
+  background: #eaeaea;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.track-box {
+  background: var(--azul);
+  color: white;
+  padding: 10px;
+  width: 200px;
+  text-align: center;
+  border-radius: 4px;
+}
+
+/* Aplicando as diferentes curvas. A duração é a mesma para todas (1.5s) para permitir a comparação visual. */
+.ease {
+  transition: transform 1.5s ease;
+}
+.linear {
+  transition: transform 1.5s linear;
+}
+.ease-in {
+  transition: transform 1.5s ease-in;
+}
+.ease-out {
+  transition: transform 1.5s ease-out;
+}
+.bounce {
+  transition: transform 1.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+/* O hover no container ativa a movimentação de todas as caixas ao mesmo tempo */
+.track-container:hover .track-box {
+  transform: translateX(600px);
+}
+
+/* 3. Transform 2D */
+.box {
+  width: 100px;
+  height: 100px;
+  background: var(--azul);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: transform 0.4s ease;
+  font-size: 0.9rem;
+}
+
+.t-translate:hover {
+  transform: translateX(50px);
+}
+.t-scale:hover {
+  transform: scale(1.2);
+}
+.t-rotate:hover {
+  transform: rotate(45deg);
+}
+.t-skew:hover {
+  transform: skewX(15deg);
+}
+.t-combined:hover {
+  transform: translateX(30px) rotate(20deg) scale(1.1);
+}
+
+/* 4. Transform Origin */
+.origin-center {
+  transform-origin: center center;
+}
+.origin-topleft {
+  transform-origin: top left;
+}
+.origin-bottom {
+  transform-origin: 0% 100%;
+}
+
+.origin-center:hover,
+.origin-topleft:hover,
+.origin-bottom:hover {
+  transform: rotate(45deg);
+}
+
+/* 5. Transform 3D */
+.perspective-container {
+  /* A perspectiva deve ser aplicada no container pai para criar a profundidade 3D */
+  perspective: 800px;
+}
+
+.t-rotateX:hover {
+  transform: rotateX(60deg);
+}
+.t-rotateY:hover {
+  transform: rotateY(60deg);
+}
+.t-translateZ:hover {
+  transform: translateZ(50px);
+}
+
+/* Flip Card Efeito Prático */
+.flip-card-container {
+  background-color: transparent;
+  width: 200px;
+  height: 250px;
+  perspective: 1000px;
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  /* Necessário para que os filhos preservem o espaço 3D durante o giro */
+  transform-style: preserve-3d;
+}
+
+.flip-card-container:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  /* Esconde o verso do elemento quando ele está de costas */
+  backface-visibility: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.flip-card-front {
+  background-color: var(--azul);
+}
+
+.flip-card-back {
+  background-color: var(--laranja);
+  /* Já inicia virado 180 graus para trás */
+  transform: rotateY(180deg);
+}

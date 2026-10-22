@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula - Clip-path e Blend Modes</title>
+    <link rel="stylesheet" href="clippath-blendmodes.css">
+</head>
+<body>
+
+    <header class="header-aula">
+        <h1>Recortes (clip-path) e Misturas (blend modes)</h1>
+        <p>Inspecione os elementos para entender como o CSS altera as formas e as cores de renderização.</p>
+    </header>
+
+    <main class="container-principal">
+
+        <section class="bloco-aula">
+            <h2>1. Formas Básicas com clip-path</h2>
+            <div class="grid-formas">
+                <div class="forma-box">
+                    <div class="shape shape-circle"></div>
+                    <span>circle(50%)</span>
+                </div>
+                <div class="forma-box">
+                    <div class="shape shape-ellipse"></div>
+                    <span>ellipse(40% 60% ...)</span>
+                </div>
+                <div class="forma-box">
+                    <div class="shape shape-triangle"></div>
+                    <span>polygon (Triângulo)</span>
+                </div>
+                <div class="forma-box">
+                    <div class="shape shape-hexagon"></div>
+                    <span>polygon (Hexágono)</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloco-aula section-angled">
+            <h2>2. Seção com Diagonal Cortada</h2>
+            <p>O fundo escuro desta área foi recortado na base utilizando um polígono. A coordenada inferior direita subiu para 85%.</p>
+            
+            <div class="card-animado">
+                <h3>Passe o mouse na imagem abaixo</h3>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400&q=80" alt="Código">
+                </div>
+                <p>O CSS anima o raio do círculo de 0% para 50%, revelando a imagem com transition.</p>
+            </div>
+        </section>
+
+        <section class="bloco-aula">
+            <h2>3. mix-blend-mode (Mistura de Elemento e Fundo)</h2>
+            <div class="split-background">
+                <h3 class="titulo-blend">EFEITO DIFFERENCE</h3>
+            </div>
+            <p class="legenda">O texto acima é branco. A propriedade <code>mix-blend-mode: difference</code> inverte a cor do texto dependendo da cor que está atrás dele, garantindo leitura em fundos complexos.</p>
+        </section>
+
+        <section class="bloco-aula">
+            <h2>4. background-blend-mode (Mistura de Camadas de Fundo)</h2>
+            <div class="hero-blend">
+                <h2>Efeito Duotone</h2>
+                <p>A cor azul de fundo está sendo multiplicada (multiply) com a imagem fotográfica.</p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

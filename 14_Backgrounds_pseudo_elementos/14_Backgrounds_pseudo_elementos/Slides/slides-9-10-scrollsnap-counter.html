@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula - Scroll Snap e CSS Counters</title>
+    <link rel="stylesheet" href="scrollsnap-counter.css">
+</head>
+<body>
+
+    <header class="header-aula">
+        <h1>Scroll-snap e CSS Counters</h1>
+        <p>Arraste os itens do carrossel para testar o encaixe e adicione novos itens nas listas pelo DevTools para ver a numeração automática.</p>
+    </header>
+
+    <main class="container-principal">
+
+        <section class="bloco-aula">
+            <h2>1. Carrossel Nativo (scroll-snap)</h2>
+            <p>Role horizontalmente. O navegador força o encaixe perfeito de cada cartão sem usar uma linha de JavaScript.</p>
+            
+            <div class="carrossel">
+                <div class="carrossel-item">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&q=80" alt="Notebook">
+                    <h3>Item 1</h3>
+                </div>
+                <div class="carrossel-item">
+                    <img src="https://images.unsplash.com/photo-1555680202-c86f0e12f086?w=400&q=80" alt="Código">
+                    <h3>Item 2</h3>
+                </div>
+                <div class="carrossel-item">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&q=80" alt="Mesa de trabalho">
+                    <h3>Item 3</h3>
+                </div>
+                <div class="carrossel-item">
+                    <img src="https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=400&q=80" alt="Laptop">
+                    <h3>Item 4</h3>
+                </div>
+                <div class="carrossel-item">
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&q=80" alt="Programação">
+                    <h3>Item 5</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="bloco-aula">
+            <h2>2. Contadores CSS: Passo a Passo</h2>
+            <p>A numeração é gerada pelo CSS. Se você duplicar a tag de um passo, a contagem se ajusta sozinha.</p>
+            
+            <div class="passos">
+                <div class="passo">Defina a estrutura HTML inicial do seu projeto.</div>
+                <div class="passo">Importe as fontes e zere as margens no CSS global.</div>
+                <div class="passo">Estruture o layout utilizando Flexbox ou CSS Grid.</div>
+                <div class="passo">Aplique os estilos de tipografia e cores da marca.</div>
+            </div>
+        </section>
+
+        <section class="bloco-aula">
+            <h2>3. Contadores CSS: FAQ (Texto Customizado)</h2>
+            <p>O contador permite adicionar texto antes ou depois da numeração de forma dinâmica.</p>
+            
+            <div class="faq-lista">
+                <div class="faq-item">O que é HTML?</div>
+                <div class="faq-item">Qual a diferença entre Flexbox e Grid?</div>
+                <div class="faq-item">Como centralizar uma div?</div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,200 @@
+:root {
+    --azul: #1A3A6B;
+    --laranja: #F7941D;
+    --fundo: #f9f9f9;
+    --texto: #333;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    padding-bottom: 50px;
+}
+
+.header-aula {
+    background-color: var(--azul);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container-principal {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.bloco-aula {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: var(--azul);
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   1. CLIP-PATH: FORMAS BÁSICAS
+   ========================================= */
+.grid-formas {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.forma-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.forma-box span {
+    font-family: monospace;
+    color: #555;
+    font-size: 0.9rem;
+}
+
+.shape {
+    width: 150px;
+    height: 150px;
+    background-color: var(--laranja);
+}
+
+/* Círculo */
+.shape-circle {
+    clip-path: circle(50%);
+}
+
+/* Elipse */
+.shape-ellipse {
+    clip-path: ellipse(40% 60% at 50% 50%);
+}
+
+/* Triângulo */
+.shape-triangle {
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+/* Hexágono */
+.shape-hexagon {
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+
+/* =========================================
+   2. CLIP-PATH: SEÇÃO CORTADA E ANIMAÇÃO
+   ========================================= */
+/* Diagonal cortada (seção com ângulo) */
+.section-angled {
+    background-color: var(--escuro, #2c3e50);
+    color: white;
+    padding: 40px 20px 80px 20px; /* Padding extra na base por causa do corte */
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+    border: none;
+    border-radius: 0;
+}
+
+.section-angled h2 {
+    color: white;
+}
+
+.card-animado {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.card {
+    width: 250px;
+    height: 250px;
+    margin: 15px auto;
+    background-color: #eee;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Animando clip-path com transition */
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    clip-path: circle(0%);
+    transition: clip-path 0.5s ease;
+}
+
+/* Revela ao hover */
+.card:hover img {
+    clip-path: circle(50%);
+}
+
+
+/* =========================================
+   3. MIX-BLEND-MODE (Elemento + Fundo)
+   ========================================= */
+.split-background {
+    /* Fundo dividido: metade claro, metade escuro para testar o blend */
+    background: linear-gradient(90deg, #f0f0f0 50%, var(--azul) 50%);
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.titulo-blend {
+    color: white;
+    font-size: 3rem;
+    /* Mistura o elemento com o fundo */
+    mix-blend-mode: difference;
+}
+
+.legenda {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    color: #666;
+}
+
+
+/* =========================================
+   4. BACKGROUND-BLEND-MODE (Camadas internas)
+   ========================================= */
+.hero-blend {
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    
+    /* Mistura background-color + background-image */
+    background: var(--azul) url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80') center/cover;
+    background-blend-mode: multiply;
+}
+
+.hero-blend h2 {
+    color: white;
+    font-size: 2.5rem;
+}

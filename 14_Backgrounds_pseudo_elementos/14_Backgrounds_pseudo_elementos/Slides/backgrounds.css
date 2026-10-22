@@ -1,0 +1,128 @@
+/* Variáveis e Reset básico */
+:root {
+    --azul-rgb: 26, 58, 107;
+    --texto: #333;
+    --fundo: #f9f9f9;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    padding-bottom: 50px;
+}
+
+.header-aula {
+    background-color: rgb(var(--azul-rgb));
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.container-principal {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.bloco-aula {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: rgb(var(--azul-rgb));
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* =========================================
+   1. MÚLTIPLOS BACKGROUNDS
+   ========================================= */
+.hero {
+    /* Altura definida para o exemplo visual */
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    border-radius: 8px;
+    
+    /* Múltiplos backgrounds separados por vírgula */
+    background: 
+        /* 1ª Camada (Topo): Overlay com gradiente semi-transparente */
+        linear-gradient(rgba(26,58,107,0.8), rgba(26,58,107,0.9)),
+        
+        /* 2ª Camada (Meio): Padrão SVG que se repete (substituindo o img/pattern.svg) */
+        url('data:image/svg+xml;utf8,<svg width="20" height="20" xmlns="http://www.w3.org/2000/svg"><circle cx="2" cy="2" r="2" fill="rgba(255,255,255,0.15)"/></svg>') repeat,
+        
+        /* 3ª Camada (Fundo): Imagem fotográfica (substituindo o img/hero.jpg) */
+        url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200&q=80') center/cover no-repeat;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* =========================================
+   2. MASK-IMAGE (Desvanecimento)
+   ========================================= */
+.exemplo-mask {
+    display: flex;
+    justify-content: center;
+    background-color: #eee;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.foto {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    display: block;
+    
+    /* Aplicação da máscara com gradiente */
+    -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent);
+    mask-image: linear-gradient(to bottom, black 70%, transparent);
+}
+
+/* =========================================
+   3. MASK-IMAGE (Forma SVG)
+   ========================================= */
+.avatar {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    
+    /* Aplicação da máscara usando um SVG embutido no formato de polígono (hexágono) 
+       para provar que não é apenas um border-radius convencional */
+    -webkit-mask-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><polygon points="50,0 100,25 100,75 50,100 0,75 0,25" fill="black"/></svg>');
+    mask-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><polygon points="50,0 100,25 100,75 50,100 0,75 0,25" fill="black"/></svg>');
+    
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    
+    -webkit-mask-position: center;
+    mask-position: center;
+}
