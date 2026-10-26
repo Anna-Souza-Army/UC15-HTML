@@ -1,9 +1,19 @@
 h1{
+    font-size: clamp(2.4rem,5vw,5rem);
     background: #7f00ff;
     color: white;
     text-align: center;
     padding: 5px;
+}
 
+h2{
+    font-size: clamp(2rem,3.5vw,3.2rem);
+}
+h3{
+    font-size: clamp(1.8rem,2.5vw,2.4rem);
+}
+p{
+    font-size: clamp(1.4rem,1.5vw,1.0rem);
 }
 h1:hover{
     background: #00c6ff ;
@@ -15,6 +25,7 @@ h1{
   font-style: normal;
 }
 ul{
+    justify-content: center;
     display: flex;
     text-align: center;
     align-items: center;
@@ -27,7 +38,7 @@ ul li{
     margin: 5px 30px;
     list-style: none;
  
-
+justify-content: center;
 }
 
 ul li:hover{
@@ -126,12 +137,30 @@ img{
         stroke-width: 0;
     }
 }
-
-body {
-    display: flex;
-    flex-direction: column; 
-    justify-content: center; 
-    align-items: center;   
-    min-height: 100vh;       
-    margin: 0;               
+@media (orientation: landscape) { 
+    
+body{
+    background: 
+    radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(194, 177, 227, 1) 100%);
 }
+
+}
+@media (orientation: portrait) { 
+    
+body{
+    background: 
+    radial-gradient(circle,rgb(0, 238, 255) 0%, rgb(132, 0, 255) 100%);
+}
+ }
+
+
+@media(min-width:768px){
+    .cards{flex-direction: row;flex-wrap: wrap;}
+    .card{flex: 1 1 45%;}
+}
+
+@media(min-width:1024px){
+    .card{flex: 1 1 30%;}
+}
+
+
