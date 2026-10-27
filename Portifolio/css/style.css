@@ -1,5 +1,5 @@
 h1{
-    font-size: clamp(2.4rem,5vw,5rem);
+    font-size: clamp(2.5rem,5vw,5rem);
     background: #7f00ff;
     color: white;
     text-align: center;
@@ -7,13 +7,21 @@ h1{
 }
 
 h2{
-    font-size: clamp(2rem,3.5vw,3.2rem);
+    font-size: clamp(2.0rem,2.5vw,2.0rem);
 }
 h3{
-    font-size: clamp(1.8rem,2.5vw,2.4rem);
+    font-size: clamp(2.0rem,2.5vw,2.0rem);
 }
+h4{
+ font-size: clamp(1.5rem,2.0vw,2.0rem);
+}
+
+strong{
+ font-size: clamp(1.5rem,1.8vw,1.5rem);  
+}
+
 p{
-    font-size: clamp(1.4rem,1.5vw,1.0rem);
+    font-size: clamp(1.0rem,1.5vw,1.0rem);
 }
 h1:hover{
     background: #00c6ff ;
@@ -24,6 +32,27 @@ h1{
   font-weight: 200;
   font-style: normal;
 }
+
+@import url("https://fonts.googleapis.com/css2?family=Russo+One&display=swap");
+
+.animated-text {
+    background-color: #0f0f1a;
+    height: 100px;
+}
+
+.animated-text svg {
+    font-family: "Russo One", sans-serif;
+    width: 100%;
+    height: 100%;
+}
+
+.animated-text text {
+    animation: stroke-draw 5s infinite alternate;
+    stroke-width: 2;
+    stroke: #1d00f5;
+    font-size: 100px;
+}
+
 ul{
     justify-content: center;
     display: flex;
@@ -92,25 +121,7 @@ img{
     object-fit: contain;
 }
 
-@import url("https://fonts.googleapis.com/css2?family=Russo+One&display=swap");
 
-.animated-text {
-    background-color: #0f0f1a;
-    height: 100px;
-}
-
-.animated-text svg {
-    font-family: "Russo One", sans-serif;
-    width: 100%;
-    height: 100%;
-}
-
-.animated-text text {
-    animation: stroke-draw 5s infinite alternate;
-    stroke-width: 2;
-    stroke: #1d00f5;
-    font-size: 100px;
-}
 
 @keyframes stroke-draw {
     0% {
