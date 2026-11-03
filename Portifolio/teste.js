@@ -22,7 +22,7 @@
 
 // let valor_da_soma = 0
 
-// valor_da_soma = soma(85, 100)
+// // valor_da_soma = soma(0.11, 0.2)
 
 // console.log(valor_da_soma)
 
