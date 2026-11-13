@@ -118,7 +118,7 @@ ul li{
 img{
     width: 300px;
     height: 200px;
-    object-fit: contain;
+    object-fit: ;
 }
 
 
@@ -197,3 +197,31 @@ body{
     padding: 18px;
 }
 
+.btn-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background: var(--azul);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition);
+  z-index: 99;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-top.visivel {
+  opacity: 1;
+  visibility: visible;
+}
+.btn-top:hover {
+  background: var(--laranja);
+  transform: translateY(-3px);
+}
