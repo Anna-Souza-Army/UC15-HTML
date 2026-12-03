@@ -53,6 +53,7 @@
    <p>Sou comunicativa, solicita, organizada, dedicada, proativa, gosto de trabalhar em equipe e estou sempre em busca de aprender novas habilidades.</p>
 
 </section>
+<!-- Habilidades -->
  <section id="habilidades">
     <h2>Habilidades</h2>
     <p>Instalação e manuntenção de software e hardware</p>
@@ -71,6 +72,7 @@
  </section>
 
 <div class="cards-grid">
+    <!-- Projetos -->
  <section id="projetos">
     <h3>Projetos </h3>
 <strong>Projeto de Hardware e Software:</strong>
@@ -103,9 +105,11 @@
   <p>Fiz os testes entrando em outros login que criei usando o Active Directory</p>
   <img src="imagens/para portifólio Redes 4.png" alt="">
 
-  <button class="btn-top" aria-label="Voltar Ao Topo">   
-    <i class="bi bi-arrow-up" aria-hidden="true"></i>
-</button>
+
+
+ <button class="btn-top" aria-label="Voltar ao topo">
+      <i class="bi bi-arrow-up" aria-hidden="true"></i>
+    </button>
 
   
 
@@ -113,7 +117,77 @@
 </div>
 
  </section>
+ <!-- Contato -->
  <section id="contato"> ... </section>
+ <section class="contato" id="contato">
+        <div class="container">
+          <h2 class="section-title">Contato</h2>
+          <div class="contato-grid">
+            <div class="contato-info">
+              <h3>Vamos conversar?</h3>
+              <p>
+                Estou disponível para projetos freelancer, estágios e
+                oportunidades CLT.
+              </p>
+              <ul class="contato-lista">
+                <li>
+                  <i class="bi bi-envelope" aria-hidden="true"></i>
+                  <a href="mailto:seu@email.com">seu@email.com</a>
+                </li>
+                <li>
+                  <i class="bi bi-geo-alt" aria-hidden="true"></i> Ribeirão
+                  Preto, SP
+                </li>
+                <li>
+                  <i class="bi bi-linkedin" aria-hidden="true"></i>
+                  <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+                </li>
+                <li>
+                  <i class="bi bi-github" aria-hidden="true"></i>
+                  <a href="#" target="_blank" rel="noopener">GitHub</a>
+                </li>
+              </ul>
+            </div>
+            <form id="formContato" class="contato-form" novalidate>
+              <div class="form-group">
+                <label for="nome"></label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  placeholder="Ana Carolina De Souza Silva"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">E-mail</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Anna.souza211a@gmail.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="mensagem">Mensagem</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  rows="5"
+                  placeholder="Sua mensagem..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <i class="bi bi-send" aria-hidden="true"></i> Enviar Mensagem
+              </button>
+              <p class="form-sucesso" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
  </main>
  <footer> ... </footer>
 
